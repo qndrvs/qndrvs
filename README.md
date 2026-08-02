@@ -5,16 +5,18 @@
 ## What I'm doing
 
 - Studying Computer Science at UNI 2026-I
+- Currently: Python fundamentals - *Think Python 3*
 
 ## Current stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
 ## Repositories
 
-Nothing for now
+| Project                                                    | Description                      | Status         |
+|------------------------------------------------------------|----------------------------------|----------------|
+| [think-python-3](https://github.com/qndrvs/think-python-3) | Study journal for Think Python 3 | 🔄 In progress |
 
 ---
 
