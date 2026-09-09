@@ -5,7 +5,7 @@
 ## What I'm doing
 
 - Studying Computer Science at UNI 2026-I
-- Currently: Python fundamentals - *Think Python 3*
+- Currently: Python scientific stack (NumPy → Pandas → Matplotlib)
 
 ## Current stack
 
@@ -16,7 +16,7 @@
 
 | Project                                                    | Description                      | Status         |
 |------------------------------------------------------------|----------------------------------|----------------|
-| [think-python-3](https://github.com/qndrvs/think-python-3) | Study journal for Think Python 3 | 🔄 In progress |
+| [think-python-3](https://github.com/qndrvs/think-python-3) | Study journal for Think Python 3 | ✅ Completed  |
 
 ---
 
